@@ -4,7 +4,7 @@ This is the Intelligent Two-Dimensional Linear Motion CNC Plotter project report
 
 The ideal functions of our CNC Plotter would be:
 ### Automatic Plotting:  
-Ploting the designated image on the paper automatically.
+Plotting the designated image on the paper automatically.
 
 ### Image Style Transformation:  
 Transform the designated image to different picture style by Gemini API.
