@@ -12,4 +12,5 @@ Transform the designated image to different picture style by Gemini API.
 ### Background Removement:  
 Removing image background.
 
--  
+### G-code Pricisely Control
+Utilizing G-code to prcisely control plotter movements and coordinates. 
