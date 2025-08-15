@@ -22,3 +22,6 @@ Used G-code to precisely control the plotter's movement and coordinate positioni
 ---
 
 Feel free to explore the pages in this wiki to learn more about how the system was built and how you can use or replicate it!
+
+## Wiki Navigation
+- [Project Overview](./Project-Overview)
