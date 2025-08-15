@@ -25,3 +25,5 @@ Feel free to explore the pages in this wiki to learn more about how the system w
 
 ## Wiki Navigation
 [1. Project Overview](./1.-Project-Overview)
+[2. Hardware Setup](./2.-Hardware-Setup)
+[3. Software Architecture](./3.-Software-Architecture)
