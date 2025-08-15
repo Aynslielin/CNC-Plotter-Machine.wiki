@@ -30,4 +30,4 @@ Feel free to explore the pages in this wiki to learn more about how the system w
 - [4. Features](./4.-Features)
 - [5. Demonstration](./5.-Demonstration)
 - [6. Installation & Usage](./6.-Installation-and-Usage)
-- [7. Appendix-/-References](./7.-Appendix-/-References)
+- [7. Appendix / References](./7.-Appendix-/-References)
